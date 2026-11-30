@@ -1,5 +1,6 @@
 {
   "name": "wos-porter",
+  "private": true,
   "displayName": "WoS Porter - Windows ARM64 Porting Agent",
   "description": "AI-powered agents that automatically port open-source x64 Windows applications to native ARM64. Analyzes repos, ports build systems and source code, builds, validates binaries, and runs tests.",
   "version": "1.0.3",
